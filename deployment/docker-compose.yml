@@ -1,0 +1,7 @@
+services:
+  contracts:
+    build: {location of dockerfile}
+    ports:
+      - "3000:3000
+    volumes:
+      - {path to your local contracts folder}:/app/contracts
